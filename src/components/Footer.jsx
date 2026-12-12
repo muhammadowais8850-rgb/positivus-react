@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-top">
-        <a href="#" className="logo"><img src="assets/logo-white.svg" alt="Positivus" width="180" height="29" /></a>
+        <a href="./" className="logo"><img src="assets/logo-white.svg" alt="Positivus" width="180" height="29" /></a>
         <nav className="footer-nav">
           {navLinks.map(l => <a key={l.label} href={l.href}>{l.label}</a>)}
         </nav>
